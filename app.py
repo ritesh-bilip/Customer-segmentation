@@ -10,8 +10,8 @@ st.write("Adjust the behavioral metrics below to see if a customer qualifies as 
 
 @st.cache_resource
 def load_objects():
-  model=joblib.load('Customer_segmaintation/best_naive_bayse_model.pkl')
-  scaler=joblib.load('Customer_segmaintation/scaler.pkl')
+  model=joblib.load('best_naive_bayse_model.pkl')
+  scaler=joblib.load('scaler.pkl')
   return model,scaler
 
 model,scaler=load_objects()
